@@ -49,9 +49,7 @@ print(book.is_available()) # False
 Both work but the second approach is what they went with.
 
 In two or three sentences, defend this choice by naming what the second version provides that
-the first does not, using the words **encapsulation** and **interface**. To support your argument
-give one concrete thing that can go wrong in the first version that cannot go
-wrong in the second.
+the first does not, using the words **encapsulation** and **interface**.
 
 ### Response 1
 
